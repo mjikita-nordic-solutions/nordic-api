@@ -25,4 +25,4 @@ jobs:
           retry-on-snapshot-warnings-timeout: 120
           warn-only: false
           license-check: true
-          deny-licenses: MIT
+          deny-licenses: GPL-3.0-only, AGPL-3.0-only

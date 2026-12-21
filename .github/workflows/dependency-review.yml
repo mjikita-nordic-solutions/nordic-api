@@ -1,4 +1,3 @@
-
 name: Dependency Review
 
 on:
@@ -25,3 +24,5 @@ jobs:
           retry-on-snapshot-warnings: true
           retry-on-snapshot-warnings-timeout: 120
           warn-only: false
+          license-check: true
+          deny-licenses: MIT

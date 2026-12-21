@@ -1,4 +1,3 @@
-
 # Development Workflow
 
 ## Purpose
@@ -31,4 +30,3 @@ for Nordic Solutions.
 
 The issue is closed automatically when its project status
 is changed to Done.
-
